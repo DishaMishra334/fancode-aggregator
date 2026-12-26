@@ -37,7 +37,7 @@ public class AppProperties {
     }
 
     public String getCanonicalMatchId() {
-        /// method rendered unusual
+        /// method
         return canonicalMatchId;
     }
 
