@@ -274,7 +274,7 @@ public class AggregatorService {
         String activeProvider = scoreResponse != null ? scoreResponse.provider() : match.getActiveProvider();
 
         return new MatchDetailResponse(
-                match.getMatchId(),
+                "By Default Ids",
                 match.getStatus(),
                 activeProvider,
                 scoreResponse,

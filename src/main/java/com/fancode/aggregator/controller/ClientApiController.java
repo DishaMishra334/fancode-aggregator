@@ -26,10 +26,6 @@ public class ClientApiController {
         this.aggregatorService = aggregatorService;
     }
 
-    /**
-     * GET /matches
-     * Matches the service knows, with client id, status, and a summary score once one exists.
-     */
     @GetMapping
     @Operation(summary = "List all known matches", description = "Returns summary list of all known matches with their client ID, status, and summary score.")
     @ApiResponse(responseCode = "200", description = "List of matches retrieved successfully")
